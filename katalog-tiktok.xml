@@ -3,7 +3,7 @@
   <channel>
     <title>Raypath Eco — katalog TikTok</title>
     <link>https://raypath.eco</link>
-    <description>Katalog produktów raypath.eco (Syncronai 2026-12-22T07:49:39.063Z)</description>
+    <description>Katalog produktów raypath.eco (Syncronai 2026-12-22T11:26:53.291Z)</description>
     <item>
       <g:sku_id>75971</g:sku_id>
       <g:id>75971</g:id>
@@ -13,11 +13,11 @@
       <g:condition>new</g:condition>
       <g:price>135.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-rozowa-raypath-75971.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-RAYPATH-75971_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-RAYPATH-75971_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-RAYPATH-75971_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-RAYPATH-75971_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-RAYPATH-75971_8.jpg</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-L-RAYPATH-75971_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-L-RAYPATH-75971_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-L-RAYPATH-75971_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-L-RAYPATH-75971_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-L-RAYPATH-75971_8.jpg</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75971</g:item_group_id>
@@ -33,11 +33,11 @@
       <g:condition>new</g:condition>
       <g:price>106.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-rozowa-raypath-75972.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-RAYPATH-75972_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-RAYPATH-75972_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-RAYPATH-75972_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-RAYPATH-75972_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-RAYPATH-75972_8.jpg</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-S-DLA-DZIECI-RAYPATH-75972_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-S-DLA-DZIECI-RAYPATH-75972_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-S-DLA-DZIECI-RAYPATH-75972_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-S-DLA-DZIECI-RAYPATH-75972_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-S-DLA-DZIECI-RAYPATH-75972_8.jpg</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75972</g:item_group_id>
@@ -99,12 +99,12 @@
       <g:condition>new</g:condition>
       <g:price>135.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-raypath-75976.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-RAYPATH-75976_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-RAYPATH-75976_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-RAYPATH-75976_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-RAYPATH-75976_5.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-RAYPATH-75976_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-RAYPATH-75976_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_5.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-L-RAYPATH-75976_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_PLATINUM</g:custom_label_1>
       <g:item_group_id>75976</g:item_group_id>
@@ -120,12 +120,12 @@
       <g:condition>new</g:condition>
       <g:price>106.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-raypath-75977.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-RAYPATH-75977_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-RAYPATH-75977_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-RAYPATH-75977_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-RAYPATH-75977_5.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-RAYPATH-75977_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-RAYPATH-75977_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_5.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-S-DLA-DZIECI-RAYPATH-75977_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_PLATINUM</g:custom_label_1>
       <g:item_group_id>75977</g:item_group_id>
@@ -183,12 +183,12 @@
       <g:condition>new</g:condition>
       <g:price>135.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-bezowa-raypath-75981.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_8.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_10.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-RAYPATH-75981_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_8.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_10.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-L-RAYPATH-75981_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75981</g:item_group_id>
@@ -204,12 +204,12 @@
       <g:condition>new</g:condition>
       <g:price>106.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-bezowa-raypath-75982.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_8.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_10.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-RAYPATH-75982_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_8.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_10.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-S-DLA-DZIECI-RAYPATH-75982_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75982</g:item_group_id>
@@ -267,10 +267,10 @@
       <g:condition>new</g:condition>
       <g:price>135.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-nova-raypath-75986.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75986_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75986_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75986_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75986_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-L-RAYPATH-75986_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-L-RAYPATH-75986_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-L-RAYPATH-75986_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-L-RAYPATH-75986_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75986</g:item_group_id>
@@ -286,10 +286,10 @@
       <g:condition>new</g:condition>
       <g:price>106.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-nova-raypath-75987.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75987_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75987_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75987_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-75987_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-S-DLA-DZIECI-RAYPATH-75987_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-S-DLA-DZIECI-RAYPATH-75987_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-S-DLA-DZIECI-RAYPATH-75987_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-S-DLA-DZIECI-RAYPATH-75987_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75987</g:item_group_id>
@@ -441,10 +441,10 @@
       <g:condition>new</g:condition>
       <g:price>195.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-morski-raypath-75997.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/612b30f09b5ee9e13321036b34653ac2/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75997_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75997_3.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75997_4.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/1c8771f550e69aa489fb118100752c24/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75997_2.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/612b30f09b5ee9e13321036b34653ac2/pol_pl_CZYSCIK-SUNBEAM-XL-MORSKI-RAYPATH-75997_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-XL-MORSKI-RAYPATH-75997_3.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-XL-MORSKI-RAYPATH-75997_4.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/1c8771f550e69aa489fb118100752c24/pol_pl_CZYSCIK-SUNBEAM-XL-MORSKI-RAYPATH-75997_2.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75997</g:item_group_id>
@@ -460,10 +460,10 @@
       <g:condition>new</g:condition>
       <g:price>195.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-popielaty-raypath-75998.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/fbe517ec8a19a8e729a215dbe2e6fcee/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-75998_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-75998_3.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-75998_4.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/54fcb1d2e4351e43689d94bdc8cf1cdf/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-75998_2.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/fbe517ec8a19a8e729a215dbe2e6fcee/pol_pl_CZYSCIK-SUNBEAM-XL-POPIELATY-RAYPATH-75998_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-XL-POPIELATY-RAYPATH-75998_3.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-XL-POPIELATY-RAYPATH-75998_4.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/54fcb1d2e4351e43689d94bdc8cf1cdf/pol_pl_CZYSCIK-SUNBEAM-XL-POPIELATY-RAYPATH-75998_2.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75998</g:item_group_id>
@@ -479,10 +479,10 @@
       <g:condition>new</g:condition>
       <g:price>381.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-morski-raypath-75999.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/f0e23d588294100f1b7a091259cea93b/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75999_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75999_3.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75999_4.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/a14fe6007671dc8776ef329728084ac3/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-75999_2.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/f0e23d588294100f1b7a091259cea93b/pol_pl_CZYSCIK-SUNBEAM-XXL-MORSKI-RAYPATH-75999_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-XXL-MORSKI-RAYPATH-75999_3.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-XXL-MORSKI-RAYPATH-75999_4.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/a14fe6007671dc8776ef329728084ac3/pol_pl_CZYSCIK-SUNBEAM-XXL-MORSKI-RAYPATH-75999_2.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>75999</g:item_group_id>
@@ -498,10 +498,10 @@
       <g:condition>new</g:condition>
       <g:price>381.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-popielaty-raypath-76000.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/0839c5b96e37e7af439e2b92905314ae/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76000_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76000_3.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76000_4.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/887a36dd4b0cc7346bba6b809aa61b34/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76000_2.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/0839c5b96e37e7af439e2b92905314ae/pol_pl_CZYSCIK-SUNBEAM-XXL-POPIELATY-RAYPATH-76000_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-XXL-POPIELATY-RAYPATH-76000_3.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-XXL-POPIELATY-RAYPATH-76000_4.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/887a36dd4b0cc7346bba6b809aa61b34/pol_pl_CZYSCIK-SUNBEAM-XXL-POPIELATY-RAYPATH-76000_2.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76000</g:item_group_id>
@@ -517,10 +517,10 @@
       <g:condition>new</g:condition>
       <g:price>381.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-rozowy-raypath-76001.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/5d404ce85ee24fcf8b82d3c430f7e61b/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76001_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76001_3.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76001_4.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/aa6b258ca401f133a9f600a4d1d38f02/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76001_2.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/5d404ce85ee24fcf8b82d3c430f7e61b/pol_pl_CZYSCIK-SUNBEAM-XXL-ROZOWY-RAYPATH-76001_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f0644e9143f57d524ef70bf65fcfe3ca/pol_pl_CZYSCIK-SUNBEAM-XXL-ROZOWY-RAYPATH-76001_3.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9af91cb53a425b60e8136a5ac23da653/pol_pl_CZYSCIK-SUNBEAM-XXL-ROZOWY-RAYPATH-76001_4.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/aa6b258ca401f133a9f600a4d1d38f02/pol_pl_CZYSCIK-SUNBEAM-XXL-ROZOWY-RAYPATH-76001_2.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76001</g:item_group_id>
@@ -573,10 +573,10 @@
       <g:condition>new</g:condition>
       <g:price>199.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/recznik-sunbeam-rozowy-raypath-76005.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/87069bac03e65f5e49666f769e5b258d/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76005_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/4e3e6d8b1ab12c18a8f3f172b0bb97d2/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76005_1.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d533976e58ec5300c3e9ec244865d609/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76005_2.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/1fafa05553c74cd40a0f705e33641eb1/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76005_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/87069bac03e65f5e49666f769e5b258d/pol_pl_RECZNIK-SUNBEAM-RM-ROZOWY-RAYPATH-76005_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/4e3e6d8b1ab12c18a8f3f172b0bb97d2/pol_pl_RECZNIK-SUNBEAM-RM-ROZOWY-RAYPATH-76005_1.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d533976e58ec5300c3e9ec244865d609/pol_pl_RECZNIK-SUNBEAM-RM-ROZOWY-RAYPATH-76005_2.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/1fafa05553c74cd40a0f705e33641eb1/pol_pl_RECZNIK-SUNBEAM-RM-ROZOWY-RAYPATH-76005_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76005</g:item_group_id>
@@ -592,10 +592,10 @@
       <g:condition>new</g:condition>
       <g:price>199.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/recznik-sunbeam-bialy-raypath-76006.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/d1bd0f3e461eb149cb9c0495228afb93/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76006_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/4e3e6d8b1ab12c18a8f3f172b0bb97d2/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76006_1.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d533976e58ec5300c3e9ec244865d609/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76006_2.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/bf026cc92212d35442cea0d6d583c4db/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76006_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/d1bd0f3e461eb149cb9c0495228afb93/pol_pl_RECZNIK-SUNBEAM-RM-BIALY-RAYPATH-76006_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/4e3e6d8b1ab12c18a8f3f172b0bb97d2/pol_pl_RECZNIK-SUNBEAM-RM-BIALY-RAYPATH-76006_1.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d533976e58ec5300c3e9ec244865d609/pol_pl_RECZNIK-SUNBEAM-RM-BIALY-RAYPATH-76006_2.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/bf026cc92212d35442cea0d6d583c4db/pol_pl_RECZNIK-SUNBEAM-RM-BIALY-RAYPATH-76006_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76006</g:item_group_id>
@@ -2846,11 +2846,11 @@
       <g:condition>new</g:condition>
       <g:price>122.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-rozowa-raypath-76156.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-RAYPATH-76156_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-RAYPATH-76156_8.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-RAYPATH-76156_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-RAYPATH-76156_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-RAYPATH-76156_7.jpg</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/5bb7162205e9c422ca1ad0f79891c5de/pol_pl_REKAWICA-ROZOWA-M-RAYPATH-76156_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5d0ccc24b728b99027f1a123f4ee2e14/pol_pl_REKAWICA-ROZOWA-M-RAYPATH-76156_8.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/aff4d0d2fc60d33c55336423e2b2221a/pol_pl_REKAWICA-ROZOWA-M-RAYPATH-76156_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/b39f1538941071973bb08dd23c0a6661/pol_pl_REKAWICA-ROZOWA-M-RAYPATH-76156_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9cfbf4142e5fc73bc728fd7a1418e59b/pol_pl_REKAWICA-ROZOWA-M-RAYPATH-76156_7.jpg</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76156</g:item_group_id>
@@ -2866,12 +2866,12 @@
       <g:condition>new</g:condition>
       <g:price>122.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-raypath-76157.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-RAYPATH-76157_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-RAYPATH-76157_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-RAYPATH-76157_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-RAYPATH-76157_5.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-RAYPATH-76157_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-RAYPATH-76157_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/d543c9182fa5df078be7636a04bef88f/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d5ee81412c99953dbb07bf4a6b568e66/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/33b270c19092730a3335f82121b1fb88/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d73276c4ea91850fa3201f596f263861/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_5.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/8f3cb1a95443b4ae1b8a4f85eb25b6b0/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/dbc99d903d000a1285fc72b3a4f61844/pol_pl_REKAWICA-BIALA-M-RAYPATH-76157_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_PLATINUM</g:custom_label_1>
       <g:item_group_id>76157</g:item_group_id>
@@ -2887,12 +2887,12 @@
       <g:condition>new</g:condition>
       <g:price>122.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-bezowa-raypath-76158.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_8.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_9.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_10.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-RAYPATH-76158_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/ca002437f7c356fb9f4e4790155e5097/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/5a5899bb045c003783a5c1b94bbe32c8/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/db729465479c20c48c024061a9c6ae8c/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_8.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/d1eaee393a3d707f66141d9cf3f021ea/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_9.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/bd8ffba13b40a72b73cddfbcb6e28443/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_10.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/0b0223e7339e87bcd4f4aaaf9cdc5fe2/pol_pl_REKAWICA-BEZOWA-M-RAYPATH-76158_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76158</g:item_group_id>
@@ -2908,10 +2908,10 @@
       <g:condition>new</g:condition>
       <g:price>122.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/rekawica-biala-nova-raypath-76159.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-76159_3.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-76159_1.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-76159_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-RAYPATH-76159_4.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/be67008c0795091abebefcae56898e80/pol_pl_REKAWICA-BIALA-NOVA-M-RAYPATH-76159_3.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/6fc1bc22fd7119bb223d7d17953ab97a/pol_pl_REKAWICA-BIALA-NOVA-M-RAYPATH-76159_1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/e8d7c285f17a3652d0865b7b68b49ab8/pol_pl_REKAWICA-BIALA-NOVA-M-RAYPATH-76159_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/32eabdd31cda94f4839758e5e98ef6d9/pol_pl_REKAWICA-BIALA-NOVA-M-RAYPATH-76159_4.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76159</g:item_group_id>
@@ -3014,17 +3014,17 @@
       <g:condition>new</g:condition>
       <g:price>117.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-rozowy-raypath-76171.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/237b50aa6e21cb9eee7ec90d4e7b7b78/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/633b12a4d5b201eb0e6680070ee57771/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_5.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/744dd214ef34b17ce574c27d3a3fe33a/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_6.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/91c3b9a6227068a9cd1eb1262f23547f/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_7.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/4fc9ea28d02dd7712523ba907a7bb244/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_8.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/4ef42cb3fd0c0792eeac06de10a230e3/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_9.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/7157120f24975b48092857b150008b35/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_10.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/fd5878fafe6e44b449ad3a3f384be9fb/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_11.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/c542d9bba755d9c81c0287201bf8c94b/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_12.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/21e90442220895e31f35bf0caa79b91e/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_13.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/0e5ccebd1a405ff8169f76c14ecf437d/pol_pl_CZYSCIK-SUNBEAM-ROZOWY-RAYPATH-76171_14.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/237b50aa6e21cb9eee7ec90d4e7b7b78/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/633b12a4d5b201eb0e6680070ee57771/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_5.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/744dd214ef34b17ce574c27d3a3fe33a/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_6.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/91c3b9a6227068a9cd1eb1262f23547f/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_7.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/4fc9ea28d02dd7712523ba907a7bb244/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_8.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/4ef42cb3fd0c0792eeac06de10a230e3/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_9.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/7157120f24975b48092857b150008b35/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_10.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/fd5878fafe6e44b449ad3a3f384be9fb/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_11.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/c542d9bba755d9c81c0287201bf8c94b/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_12.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/21e90442220895e31f35bf0caa79b91e/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_13.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/0e5ccebd1a405ff8169f76c14ecf437d/pol_pl_CZYSCIK-SUNBEAM-L-ROZOWY-RAYPATH-76171_14.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76171</g:item_group_id>
@@ -3040,17 +3040,17 @@
       <g:condition>new</g:condition>
       <g:price>117.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-popielaty-raypath-76172.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/3b66d41e5b64d1b94adae7b14bebbdd6/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/626e097d24b996efa213ae8804d8f76f/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_19.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/6fa97b159aeb757d0eceb34352bff15b/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_20.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/28ebe6db1ac14a4892a95d6be39f79ab/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_6.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/a6b1a64920df625486b914169e6a49b1/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_7.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f9fdd08555edf3d376029c3278f41895/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_8.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/1fd96e312e3f9c25d32a8d2cce379d17/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_9.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/583ca1090584c1fde57eae7afe23ca89/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_10.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/01e4eb32efb0efc5aed47e61b913299d/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_11.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/0823ba214426ec69b95d1f5d51506151/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_12.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/9cec66fbca028d10461089e225d61de6/pol_pl_CZYSCIK-SUNBEAM-POPIELATY-RAYPATH-76172_13.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/3b66d41e5b64d1b94adae7b14bebbdd6/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/626e097d24b996efa213ae8804d8f76f/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_19.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/6fa97b159aeb757d0eceb34352bff15b/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_20.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/28ebe6db1ac14a4892a95d6be39f79ab/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_6.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/a6b1a64920df625486b914169e6a49b1/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_7.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f9fdd08555edf3d376029c3278f41895/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_8.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/1fd96e312e3f9c25d32a8d2cce379d17/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_9.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/583ca1090584c1fde57eae7afe23ca89/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_10.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/01e4eb32efb0efc5aed47e61b913299d/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_11.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/0823ba214426ec69b95d1f5d51506151/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_12.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/9cec66fbca028d10461089e225d61de6/pol_pl_CZYSCIK-SUNBEAM-L-POPIELATY-RAYPATH-76172_13.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76172</g:item_group_id>
@@ -3066,17 +3066,17 @@
       <g:condition>new</g:condition>
       <g:price>117.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/czyscik-sunbeam-morski-raypath-76173.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/5b12447ef6fa4c69196d955cbf68fab8/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_1.png</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/aa169091aeeb1262b44f38a5540b046a/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_19.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/449c634998013b67167d50a6df350437/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_20.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/e675de60e297a57dc6da9946242ef05d/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_21.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/772ae7b6e02e18209b37e299ea636f8a/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_5.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/8f03502b8b2beeb65c1c81017a39bcbd/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_2.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/28b9e902b9e2c480faa70bec99634c48/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_6.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/b486cfb7862afb3a929586e4e11cf314/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_7.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/f330163bff8d397730c6148f7ffebdc8/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_8.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/8db956f9ab02de113d3476bf60c61140/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_9.png</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/6e96b581763644b688b661339e5b4291/pol_pl_CZYSCIK-SUNBEAM-MORSKI-RAYPATH-76173_10.png</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/5b12447ef6fa4c69196d955cbf68fab8/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_1.png</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/aa169091aeeb1262b44f38a5540b046a/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_19.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/449c634998013b67167d50a6df350437/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_20.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/e675de60e297a57dc6da9946242ef05d/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_21.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/772ae7b6e02e18209b37e299ea636f8a/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_5.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/8f03502b8b2beeb65c1c81017a39bcbd/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/28b9e902b9e2c480faa70bec99634c48/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_6.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/b486cfb7862afb3a929586e4e11cf314/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_7.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/f330163bff8d397730c6148f7ffebdc8/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_8.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/8db956f9ab02de113d3476bf60c61140/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_9.png</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/6e96b581763644b688b661339e5b4291/pol_pl_CZYSCIK-SUNBEAM-L-MORSKI-RAYPATH-76173_10.png</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76173</g:item_group_id>
@@ -3092,8 +3092,8 @@
       <g:condition>new</g:condition>
       <g:price>514.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/recznik-sunbeam-rozowy-raypath-76174.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/ab1e916ce8240c71f68364f38f4dd4e0/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76174_5.jpg</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/a9513d4fd200a9fc9ab579e1a2e37d77/pol_pl_RECZNIK-SUNBEAM-ROZOWY-RAYPATH-76174_6.jpg</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/ab1e916ce8240c71f68364f38f4dd4e0/pol_pl_RECZNIK-SUNBEAM-70x150-ROZOWY-RAYPATH-76174_5.jpg</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/a9513d4fd200a9fc9ab579e1a2e37d77/pol_pl_RECZNIK-SUNBEAM-70x150-ROZOWY-RAYPATH-76174_6.jpg</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76174</g:item_group_id>
@@ -3109,11 +3109,11 @@
       <g:condition>new</g:condition>
       <g:price>514.00 PLN</g:price>
       <g:link>https://raypath.eco/pl/products/recznik-sunbeam-bialy-raypath-76175.html</g:link>
-      <g:image_link>https://raypath.eco/hpeciai/f60566d331fedac74b0562a3dc9089fe/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76175_5.jpg</g:image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/4805cfac21e84f7c67f5df7614aab5ad/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76175_6.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/c8fc6669a6950c7de87d369a12bc70f9/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76175_7.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/675d75ef13cc30f1754f9ebc57e186f9/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76175_8.jpg</g:additional_image_link>
-      <g:additional_image_link>https://raypath.eco/hpeciai/1065b30e45b787796cf4e79c5102ced0/pol_pl_RECZNIK-SUNBEAM-BIALY-RAYPATH-76175_9.jpg</g:additional_image_link>
+      <g:image_link>https://raypath.eco/hpeciai/f60566d331fedac74b0562a3dc9089fe/pol_pl_RECZNIK-SUNBEAM-70x150-BIALY-RAYPATH-76175_5.jpg</g:image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/4805cfac21e84f7c67f5df7614aab5ad/pol_pl_RECZNIK-SUNBEAM-70x150-BIALY-RAYPATH-76175_6.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/c8fc6669a6950c7de87d369a12bc70f9/pol_pl_RECZNIK-SUNBEAM-70x150-BIALY-RAYPATH-76175_7.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/675d75ef13cc30f1754f9ebc57e186f9/pol_pl_RECZNIK-SUNBEAM-70x150-BIALY-RAYPATH-76175_8.jpg</g:additional_image_link>
+      <g:additional_image_link>https://raypath.eco/hpeciai/1065b30e45b787796cf4e79c5102ced0/pol_pl_RECZNIK-SUNBEAM-70x150-BIALY-RAYPATH-76175_9.jpg</g:additional_image_link>
       <g:brand>Raypath</g:brand>
       <g:custom_label_1>SYNC_GOLD</g:custom_label_1>
       <g:item_group_id>76175</g:item_group_id>
